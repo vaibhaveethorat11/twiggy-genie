@@ -1,4 +1,4 @@
-import { pgTable, text, integer, real, doublePrecision, boolean, index } from "drizzle-orm/pg-core";
+import { pgTable, text, integer, real, doublePrecision, boolean, index, uuid, timestamp } from "drizzle-orm/pg-core";
 
 export const restaurants = pgTable("restaurants", {
   id: text("id").primaryKey(), // "R001": keep dataset ids, the hidden tests use them
@@ -30,3 +30,22 @@ export const dishes = pgTable(
   },
   (t) => [index("dishes_restaurant_idx").on(t.restaurantId)],
 );
+
+export const users = pgTable("users", {
+  id: uuid("id").primaryKey().defaultRandom(),
+  email: text("email").notNull().unique(),
+  passwordHash: text("password_hash"), // null for test users, so they cannot log in
+  address: text("address").notNull(),
+  city: text("city").notNull(),
+  lat: doublePrecision("lat").notNull(),
+  lng: doublePrecision("lng").notNull(),
+  diet: text("diet", { enum: ["veg", "jain", "eggetarian", "nonveg"] }).notNull(),
+  allergens: text("allergens").array().notNull(),
+  budget: integer("budget").notNull(),
+});
+
+export const tokens = pgTable("tokens", {
+  tokenHash: text("token_hash").primaryKey(), // we never store the token itself
+  userId: uuid("user_id").notNull().references(() => users.id, { onDelete: "cascade" }),
+  expiresAt: timestamp("expires_at", { withTimezone: true }).notNull(),
+});
