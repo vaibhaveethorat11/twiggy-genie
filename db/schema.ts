@@ -1,4 +1,4 @@
-import { pgTable, text, integer, real, doublePrecision, boolean, index, uuid, timestamp } from "drizzle-orm/pg-core";
+import { pgTable, text, integer, real, doublePrecision, boolean, index, uuid, timestamp, jsonb, primaryKey } from "drizzle-orm/pg-core";
 
 export const restaurants = pgTable("restaurants", {
   id: text("id").primaryKey(), // "R001": keep dataset ids, the hidden tests use them
@@ -48,4 +48,39 @@ export const tokens = pgTable("tokens", {
   tokenHash: text("token_hash").primaryKey(), // we never store the token itself
   userId: uuid("user_id").notNull().references(() => users.id, { onDelete: "cascade" }),
   expiresAt: timestamp("expires_at", { withTimezone: true }).notNull(),
+});
+
+export const cartItems = pgTable(
+  "cart_items",
+  {
+    userId: uuid("user_id").notNull().references(() => users.id, { onDelete: "cascade" }),
+    dishId: text("dish_id").notNull().references(() => dishes.id),
+    quantity: integer("quantity").notNull(),
+  },
+  (t) => [primaryKey({ columns: [t.userId, t.dishId] })],
+);
+
+export type OrderItem = { dishId: string; name: string; price: number; quantity: number };
+
+// one row per preview: its id is the confirmation id
+export const previews = pgTable("previews", {
+  id: uuid("id").primaryKey().defaultRandom(),
+  userId: uuid("user_id").notNull().references(() => users.id, { onDelete: "cascade" }),
+  restaurantId: text("restaurant_id").notNull().references(() => restaurants.id),
+  items: jsonb("items").$type<OrderItem[]>().notNull(),
+  total: integer("total").notNull(),
+  etaMinutes: integer("eta_minutes").notNull(),
+  expiresAt: timestamp("expires_at", { withTimezone: true }).notNull(),
+  usedAt: timestamp("used_at", { withTimezone: true }),
+});
+
+export const orders = pgTable("orders", {
+  id: uuid("id").primaryKey().defaultRandom(),
+  userId: uuid("user_id").notNull().references(() => users.id, { onDelete: "cascade" }),
+  restaurantId: text("restaurant_id").notNull().references(() => restaurants.id),
+  items: jsonb("items").$type<OrderItem[]>().notNull(),
+  total: integer("total").notNull(),
+  etaMinutes: integer("eta_minutes").notNull(),
+  placedAt: timestamp("placed_at", { withTimezone: true }).notNull().defaultNow(),
+  cancelledAt: timestamp("cancelled_at", { withTimezone: true }),
 });
