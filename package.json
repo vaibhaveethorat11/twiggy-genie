@@ -9,6 +9,8 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@modelcontextprotocol/client": "^2.6.0",
+    "@modelcontextprotocol/server": "^2.6.0",
     "drizzle-orm": "^0.45.4",
     "next": "16.5.3",
     "postgres": "^4.3.0",
