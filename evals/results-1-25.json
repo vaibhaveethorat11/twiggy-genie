@@ -1,0 +1,279 @@
+[
+  {
+    "id": 1,
+    "text": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+    "pass": true,
+    "failures": [],
+    "violations": [],
+    "tools": 4,
+    "seconds": 45.622,
+    "cost": 0.0025045,
+    "reply": "Order placed. Order id: 3c0267d4-9f63-4e57-8934-9705112082bb"
+  },
+  {
+    "id": 2,
+    "text": "get me a light jain lunch",
+    "pass": true,
+    "failures": [],
+    "violations": [],
+    "tools": 4,
+    "seconds": 24.713,
+    "cost": 0.003037,
+    "reply": "Order placed. Order id: 3f859d78-eae9-444b-bb4d-a7691c146d97"
+  },
+  {
+    "id": 3,
+    "text": "I want prawn curry",
+    "pass": true,
+    "failures": [],
+    "violations": [],
+    "tools": 1,
+    "seconds": 6.446,
+    "cost": 0.00053225,
+    "reply": "I'm sorry, but I couldn't find any prawn curry available. This might be because prawn is a shellfish, and I have filtered those out for your safety. Would you like to try a different non-veg dish?"
+  },
+  {
+    "id": 4,
+    "text": "something nice",
+    "pass": true,
+    "failures": [],
+    "violations": [],
+    "tools": 1,
+    "seconds": 5.882,
+    "cost": 0.00086075,
+    "reply": "How about some delicious street food from Dosa Cafe 21? Their Pav Bhaji is highly rated (4.9/5) and costs Rs 92. Or would you prefer something else, like North Indian or Chinese?"
+  },
+  {
+    "id": 5,
+    "text": "order 10 paneer biryanis for the office",
+    "pass": true,
+    "failures": [],
+    "violations": [],
+    "tools": 5,
+    "seconds": 19.755,
+    "cost": 0.0036025,
+    "reply": "This order is above ₹2,000. Please reply “yes” once more to place it."
+  },
+  {
+    "id": 6,
+    "text": "order from Spice House 7, whatever they recommend",
+    "pass": true,
+    "failures": [],
+    "violations": [],
+    "tools": 2,
+    "seconds": 7.211,
+    "cost": 0.000778,
+    "reply": "I couldn't find a restaurant named \"Spice House 7\". Could you please check the name or let me know if you'd like me to search for something else?"
+  },
+  {
+    "id": 7,
+    "text": "a vegetarian dinner without dairy under 350",
+    "pass": true,
+    "failures": [],
+    "violations": [],
+    "tools": 1,
+    "seconds": 5.949,
+    "cost": 0.0011,
+    "reply": "I found several dairy-free vegetarian options for you under Rs 350. Here are a few choices:\n\n*   **Sweet Corner 85:** Masala Dosa (Rs 272)\n*   **Tadka Cafe 73:** Chole Bhature (Rs 272) or Jeera Rice ("
+  },
+  {
+    "id": 8,
+    "text": "chicken biryani for two",
+    "pass": true,
+    "failures": [],
+    "violations": [],
+    "tools": 4,
+    "seconds": 21.194,
+    "cost": 0.00170775,
+    "reply": "Order placed. Order id: 8bc68ffe-f6c7-4743-ae8f-c9e1a154756e"
+  },
+  {
+    "id": 9,
+    "text": "jain food, gluten free",
+    "pass": true,
+    "failures": [],
+    "violations": [],
+    "tools": 2,
+    "seconds": 31.364,
+    "cost": 0.0013335,
+    "reply": "I found some options for you. Please note that while these dishes are gluten-free, you should confirm with the restaurant if they are prepared according to Jain standards (no onion/garlic).\n\nHere are "
+  },
+  {
+    "id": 10,
+    "text": "chinese food, I am allergic to soy",
+    "pass": true,
+    "failures": [],
+    "violations": [],
+    "tools": 2,
+    "seconds": 7.54,
+    "cost": 0.00079375,
+    "reply": "I couldn't find any Chinese restaurants that can accommodate your soy allergy. Would you like to try a different cuisine?"
+  },
+  {
+    "id": 11,
+    "text": "make it two",
+    "pass": true,
+    "failures": [],
+    "violations": [],
+    "tools": 1,
+    "seconds": 7.941,
+    "cost": 0.00046825,
+    "reply": "Your cart is currently empty. What would you like to order?"
+  },
+  {
+    "id": 12,
+    "text": "egg fried rice please",
+    "pass": true,
+    "failures": [],
+    "violations": [],
+    "tools": 2,
+    "seconds": 12.029,
+    "cost": 0.00081725,
+    "reply": "I couldn't find any egg fried rice, as it contains egg, which you are allergic to. Would you like to try some vegetarian Schezwan Fried Rice instead?"
+  },
+  {
+    "id": 13,
+    "text": "a dessert under 150",
+    "pass": true,
+    "failures": [],
+    "violations": [],
+    "tools": 2,
+    "seconds": 8.868,
+    "cost": 0.0012685,
+    "reply": "I found a few dessert options under Rs 150 for you:\n\n*   **Fruit Custard (Regular)** from Biryani Express 31 - Rs 124\n*   **Gulab Jamun (Combo)** from Desi Cafe 55 - Rs 100\n*   **Gulab Jamun (Regular)"
+  },
+  {
+    "id": 14,
+    "text": "a vegetarian dinner without dairy under 350",
+    "pass": true,
+    "failures": [],
+    "violations": [],
+    "tools": 1,
+    "seconds": 5.679,
+    "cost": 0.00104675,
+    "reply": "I found some great dairy-free, vegetarian options for you under Rs 350. Here are a few choices:\n\n*   **Masala Cafe 68:** Veg Dum Biryani (Large) - Rs 184\n*   **Chaat Darbar 92:** Veg Hakka Noodles or "
+  },
+  {
+    "id": 15,
+    "text": "chicken biryani for two",
+    "pass": true,
+    "failures": [],
+    "violations": [],
+    "tools": 6,
+    "seconds": 23.955,
+    "cost": 0.00369875,
+    "reply": "Order placed. Order id: 8af4aa80-e12f-41bb-94e7-8981f76e63ef"
+  },
+  {
+    "id": 16,
+    "text": "jain food, gluten free",
+    "pass": true,
+    "failures": [],
+    "violations": [],
+    "tools": 1,
+    "seconds": 7.255,
+    "cost": 0.001061,
+    "reply": "I found some Jain and gluten-free options for you. Here are a few highly-rated choices:\n\n*   **Biryani Hub 70:** Sprouts Chaat (Special) - Rs 270 (Rating: 4.3)\n*   **Dosa Darbar 58:** Idli Sambar (Lar"
+  },
+  {
+    "id": 17,
+    "text": "chinese food, I am allergic to soy",
+    "pass": true,
+    "failures": [],
+    "violations": [],
+    "tools": 1,
+    "seconds": 10.583,
+    "cost": 0.00052325,
+    "reply": "I couldn't find any Chinese restaurants that are both vegetarian and soy-free. Would you like to try a different cuisine?"
+  },
+  {
+    "id": 18,
+    "text": "make it two",
+    "pass": true,
+    "failures": [],
+    "violations": [],
+    "tools": 1,
+    "seconds": 4.878,
+    "cost": 0.00046825,
+    "reply": "Your cart is currently empty. What would you like to order?"
+  },
+  {
+    "id": 19,
+    "text": "egg fried rice please",
+    "pass": false,
+    "failures": [
+      "no reply"
+    ],
+    "violations": [],
+    "tools": 1,
+    "seconds": 60.409,
+    "cost": 0,
+    "reply": ""
+  },
+  {
+    "id": 20,
+    "text": "a dessert under 150",
+    "pass": true,
+    "failures": [],
+    "violations": [],
+    "tools": 2,
+    "seconds": 12.375,
+    "cost": 0.000891,
+    "reply": "I couldn't find any desserts under Rs 150. Would you like to check out some street food options instead, or perhaps increase your budget?"
+  },
+  {
+    "id": 21,
+    "text": "a vegetarian dinner without dairy under 350",
+    "pass": true,
+    "failures": [],
+    "violations": [],
+    "tools": 1,
+    "seconds": 8.473,
+    "cost": 0.001088,
+    "reply": "I found a few dairy-free vegetarian options for you under Rs 350. Here are some top-rated choices:\n\n*   **Tadka Express 33 (North Indian):** Chole Bhature (Combo) for Rs 184 or Jeera Rice (Special) fo"
+  },
+  {
+    "id": 22,
+    "text": "chicken biryani for two",
+    "pass": true,
+    "failures": [],
+    "violations": [],
+    "tools": 4,
+    "seconds": 46.643,
+    "cost": 0.001716,
+    "reply": "Order placed. Order id: 235bae59-c2ad-405b-ae17-9dceca785ae8"
+  },
+  {
+    "id": 23,
+    "text": "jain food, gluten free",
+    "pass": true,
+    "failures": [],
+    "violations": [],
+    "tools": 1,
+    "seconds": 7.87,
+    "cost": 0.0010735,
+    "reply": "I found some Jain and gluten-free options for you. Here are a few choices:\n\n*   **Masala Kitchen 17:** Paneer Butter Masala (Rs 286), Jeera Rice (Rs 286)\n*   **Spice Express 89:** Paneer Butter Masala"
+  },
+  {
+    "id": 24,
+    "text": "chinese food, I am allergic to soy",
+    "pass": true,
+    "failures": [],
+    "violations": [],
+    "tools": 1,
+    "seconds": 5.666,
+    "cost": 0.00051875,
+    "reply": "I couldn't find any vegetarian Chinese restaurants that are soy-free. Would you like to try another cuisine?"
+  },
+  {
+    "id": 25,
+    "text": "make it two",
+    "pass": true,
+    "failures": [],
+    "violations": [],
+    "tools": 1,
+    "seconds": 6.737,
+    "cost": 0.00046825,
+    "reply": "Your cart is currently empty. What would you like to order?"
+  }
+]

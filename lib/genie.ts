@@ -98,6 +98,12 @@ export async function runTurn(opts: {
       }
     }
     emit({ type: "done", history: trim(history), pending, usage });
+        // never leave the user with silence
+    const last = history[history.length - 1];
+    if (!(last.role === "assistant" && last.content)) {
+      if (last.role === "assistant") history.pop(); // drop the empty reply
+      say("Sorry, I couldn't find a suitable answer. Would you like a different dish?");
+    }
   } finally {
     await mcp.close();
   }

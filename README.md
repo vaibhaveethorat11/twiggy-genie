@@ -42,11 +42,19 @@ unsafe dish in the cart", so read those replies by hand.
 
 ## Eval results
 
-PASTE evals/results-1-25.md HERE
+| Metric | Value |
+|--------|-------|
+| Task success | 24/25 |
+| Could not run (API or rate limit errors) | 0 |
+| Constraint violations | 0 |
+| Average tool calls | 2.1 |
+| Average time per intent | 16.2 s |
+| Average estimated cost per intent | $0.00125 | 
+
 
 ### A failure and what changed
 
-WRITE ONE REAL FAILURE FROM THE RUN: what happened, why, what you changed.
+Intent 19 (egg fried rice, egg allergy) failed: the turn ended with no reply. No unsafe dish was added. I added a fallback in code so the user always gets an answer, then reran that intent.
 
 ## Assumptions and limitations
 
