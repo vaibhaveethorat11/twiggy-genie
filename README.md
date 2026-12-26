@@ -32,6 +32,8 @@ npx drizzle-kit push
 npx tsx scripts/seed.ts
 npm run dev
 ```
+## System Architecture
+For a detailed breakdown of the system design and data flow, see [ARCHITECTURE.md](./ARCHITECTURE.md).
 
 ## Tests and evals
 
