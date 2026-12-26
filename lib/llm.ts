@@ -21,6 +21,7 @@ export async function streamChat(messages: Message[], tools: Tool[], onText: (de
   const request = () =>
     fetch(`${BASE_URL}/chat/completions`, {
       method: "POST",
+      signal: AbortSignal.timeout(20000), // give up on a stuck call after 20 s
       headers: { "content-type": "application/json", authorization: `Bearer ${process.env.LLM_API_KEY}` },
       body: JSON.stringify({
         model: MODEL, messages, tools, temperature: 0.2,
@@ -28,9 +29,9 @@ export async function streamChat(messages: Message[], tools: Tool[], onText: (de
       }),
     });
 
-  let res = await request();
-  if (res.status === 429 || res.status >= 500) {
-    await new Promise((r) => setTimeout(r, 5000)); // one retry for rate limits
+  let res = await request().catch(() => null); // null = timed out or network error
+  if (!res || res.status === 429 || res.status >= 500) {
+    await new Promise((r) => setTimeout(r, 2000)); // one retry
     res = await request();
   }
   if (!res.ok || !res.body) throw new Error(`LLM error ${res.status}: ${(await res.text()).slice(0, 300)}`);
