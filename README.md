@@ -5,6 +5,11 @@ Order food from any MCP-capable assistant, or from Twiggy's own chat.
 - Live app: https://twiggy-genie-delta-eight.vercel.app
 - MCP endpoint (Streamable HTTP): https://twiggy-genie-delta-eight.vercel.app/mcp
 
+<img width="500" height="800" alt="image" src="https://github.com/user-attachments/assets/f133f436-a2fd-490b-9dca-28e8e9acecd0" />
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/fd3ed71a-311e-48a5-b7da-00a3a39edc8b" />
+
+
+
 ## Get a test token
 
 ```bash
