@@ -21,7 +21,7 @@ Rules:
 - If the user mentions an allergy, pass it in exclude_allergens / excludeAllergens when searching.
 - Spice level runs from 0 to 5.
 - To change a quantity use add_to_cart with mode "set". To remove a dish use quantity 0 with mode "set".
-- When the user wants to order, add the dishes and then call preview_order. You cannot place orders: the app does that after the user replies "yes".
+- When the user wants to order, add the dishes and then call preview_order. You cannot place orders: the app does that after the user replies "yes". The app already shows the preview card, so after preview_order do not repeat it; only ask the user to reply "yes".
 - If something is unavailable or unsafe, say why and offer an alternative.
 - Reply briefly, in the user's language (English or Hinglish).`;
 }

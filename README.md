@@ -1,36 +1,59 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Twiggy Genie
 
-## Getting Started
+Order food from any MCP-capable assistant, or from Twiggy's own chat.
 
-First, run the development server:
+- Live app: https://twiggy-genie-delta-eight.vercel.app
+- MCP endpoint (Streamable HTTP): https://twiggy-genie-delta-eight.vercel.app/mcp
+
+## Get a test token
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+curl -X POST https://twiggy-genie-delta-eight.vercel.app/api/eval/token \
+  -H "content-type: application/json" \
+  -d '{"diet":"veg","allergens":["peanut"],"city":"Pune","budget":500}'
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Use the returned token as `Authorization: Bearer <token>`. With MCP Inspector
+(`npx @modelcontextprotocol/inspector`) choose Streamable HTTP, enter the endpoint and add that header.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Tools: search_restaurants, get_menu, add_to_cart, view_cart, preview_order, place_order, track_order, cancel_order.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Run locally
 
-## Learn More
+```bash
+npm install
+# .env.local: DATABASE_URL, LLM_API_KEY (optional: LLM_BASE_URL, LLM_MODEL, ENFORCE_HOURS, ORDER_STEP_SECONDS)
+npx drizzle-kit push
+npx tsx scripts/seed.ts
+npm run dev
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Tests and evals
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npx vitest run                                  # rule tests
+npx tsx scripts/mcp-smoke.ts <baseUrl>          # full MCP order flow
+npx tsx scripts/eval.ts <baseUrl> 1 25          # agent evals
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The eval uses a simple simulated user: if Genie lists options without a preview, it asks Genie to pick one.
+Violations are checked against the raw dataset. "Refuse or alternative" is only checked as "replied, with no
+unsafe dish in the cart", so read those replies by hand.
 
-## Deploy on Vercel
+## Eval results
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+PASTE evals/results-1-25.md HERE
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### A failure and what changed
+
+WRITE ONE REAL FAILURE FROM THE RUN: what happened, why, what you changed.
+
+## Assumptions and limitations
+
+- ETA is prep time plus straight-line distance at 25 km/h, from the city centre (the address text is not geocoded).
+- No delivery fees or taxes. One restaurant per cart.
+- The live deployment sets ENFORCE_HOURS=false, so only `is_open` closes a restaurant.
+- Over budget shows a warning. Above Rs 2000 needs a second confirmation.
+- Outside MCP clients: the server requires a preview id, but cannot prove that their user said yes.
+- Allergies typed in chat (not saved in the profile) are applied by the model through search filters only.
+- Order updates in the web app use polling, not SSE or WebSocket.
