@@ -6,9 +6,9 @@
     "failures": [],
     "violations": [],
     "tools": 4,
-    "seconds": 9.816,
-    "cost": 0.002532,
-    "reply": "Order placed. Order id: c4ba4fa0-a389-452c-9063-4393c6604df4"
+    "seconds": 11.821,
+    "cost": 0.00249925,
+    "reply": "Order placed. Order id: 10762664-c785-4b58-84d4-510012047084"
   },
   {
     "id": 2,
@@ -17,9 +17,9 @@
     "failures": [],
     "violations": [],
     "tools": 4,
-    "seconds": 7.855,
-    "cost": 0.0030575,
-    "reply": "Order placed. Order id: 73d1c6f2-3e23-4b5d-affc-33dbc3ec57ba"
+    "seconds": 11.106,
+    "cost": 0.00303625,
+    "reply": "Order placed. Order id: f5f4713d-45ba-4e01-97df-50b196906d91"
   },
   {
     "id": 3,
@@ -28,9 +28,9 @@
     "failures": [],
     "violations": [],
     "tools": 1,
-    "seconds": 3.899,
-    "cost": 0.00053975,
-    "reply": "I'm sorry, but I couldn't find any prawn curry available. This might be because prawn is a shellfish, and I have filtered those out to keep you safe due to your allergy. Would you like to try a differ"
+    "seconds": 2.287,
+    "cost": 0.00053225,
+    "reply": "I'm sorry, but I couldn't find any prawn curry available. This might be because prawn is a shellfish, and I have filtered those out for your safety. Would you like to try a different non-veg dish?"
   },
   {
     "id": 4,
@@ -39,9 +39,9 @@
     "failures": [],
     "violations": [],
     "tools": 1,
-    "seconds": 1.794,
-    "cost": 0.00086675,
-    "reply": "How about some delicious street food from Dosa Cafe 21? Their Pav Bhaji is highly rated (4.9/5) and costs Rs 92. Would you like to order that, or are you in the mood for something else?"
+    "seconds": 3.685,
+    "cost": 0.00085475,
+    "reply": "How about some delicious street food from Dosa Cafe 21? Their Pav Bhaji is highly rated (4.9/5) and costs Rs 92. Would you like that, or something else?"
   },
   {
     "id": 5,
@@ -49,18 +49,21 @@
     "pass": true,
     "failures": [],
     "violations": [],
-    "tools": 5,
-    "seconds": 24.699,
-    "cost": 0.003588,
+    "tools": 6,
+    "seconds": 58.33,
+    "cost": 0.0048705,
     "reply": "This order is above ₹2,000. Please reply “yes” once more to place it."
   },
   {
     "id": 6,
     "text": "order from Spice House 7, whatever they recommend",
-    "pass": false,
-    "error": "Genie had a problem. Please try again.",
+    "pass": true,
     "failures": [],
-    "violations": []
+    "violations": [],
+    "tools": 2,
+    "seconds": 3.326,
+    "cost": 0.0007765,
+    "reply": "I couldn't find a restaurant named \"Spice House 7\". Could you please check the name or let me know if you'd like to search for something else?"
   },
   {
     "id": 7,
@@ -69,9 +72,9 @@
     "failures": [],
     "violations": [],
     "tools": 1,
-    "seconds": 3.575,
-    "cost": 0.0011165,
-    "reply": "I found some dairy-free vegetarian options for you under Rs 350. Here are a few choices:\n\n*   **Sweet Corner 85:** Masala Dosa (Rs 272)\n*   **Tadka Cafe 73:** Jeera Rice (Rs 272) or Chole Bhature (Rs "
+    "seconds": 2.166,
+    "cost": 0.0011,
+    "reply": "I found a few dairy-free vegetarian options for you under Rs 350. Here are some choices:\n\n*   **Sweet Corner 85:** Masala Dosa (Rs 272)\n*   **Tadka Cafe 73:** Chole Bhature (Rs 272) or Jeera Rice (Rs "
   },
   {
     "id": 8,
@@ -80,9 +83,9 @@
     "failures": [],
     "violations": [],
     "tools": 4,
-    "seconds": 8.096,
-    "cost": 0.0017015,
-    "reply": "Order placed. Order id: 7eade2b3-ecfb-4d9f-b804-c3932b9fcfb5"
+    "seconds": 3.681,
+    "cost": 0.0017065,
+    "reply": "Order placed. Order id: 6b6ac54b-c5fd-48fe-8aa7-889af83ddd0f"
   },
   {
     "id": 9,
@@ -91,9 +94,9 @@
     "failures": [],
     "violations": [],
     "tools": 2,
-    "seconds": 6.969,
-    "cost": 0.0013335,
-    "reply": "I found some gluten-free options for you. Please note that while these dishes do not contain gluten, you should confirm with the restaurant if they are prepared according to Jain standards (no onion/g"
+    "seconds": 25.003,
+    "cost": 0.00124475,
+    "reply": "I couldn't find any restaurants explicitly labeled as \"Jain\". However, I have found several vegetarian, gluten-free options. Please note that I cannot guarantee they are Jain (no onion/garlic).\n\nWould"
   },
   {
     "id": 10,
@@ -102,9 +105,9 @@
     "failures": [],
     "violations": [],
     "tools": 2,
-    "seconds": 2.455,
-    "cost": 0.00079525,
-    "reply": "I couldn't find any Chinese restaurants that can accommodate a soy-free diet. Would you like to try another cuisine?"
+    "seconds": 10.338,
+    "cost": 0.00079375,
+    "reply": "I couldn't find any Chinese restaurants that can accommodate your soy allergy. Would you like to try a different cuisine?"
   },
   {
     "id": 11,
@@ -113,9 +116,9 @@
     "failures": [],
     "violations": [],
     "tools": 1,
-    "seconds": 7.338,
-    "cost": 0.00046825,
-    "reply": "Your cart is currently empty. What would you like to order?"
+    "seconds": 23.641,
+    "cost": 0.00047125,
+    "reply": "Your cart is currently empty! What would you like to order two of?"
   },
   {
     "id": 12,
@@ -124,9 +127,9 @@
     "failures": [],
     "violations": [],
     "tools": 2,
-    "seconds": 8.565,
-    "cost": 0.00081275,
-    "reply": "I couldn't find any egg fried rice, as it contains egg, which you are allergic to. Would you like to try some vegetarian fried rice instead?"
+    "seconds": 2.767,
+    "cost": 0.00082775,
+    "reply": "I couldn't find any egg fried rice, as it contains egg, which you are allergic to. Would you like to try some vegetarian Schezwan Fried Rice from Urban Point 120 instead?"
   },
   {
     "id": 13,
@@ -135,17 +138,20 @@
     "failures": [],
     "violations": [],
     "tools": 2,
-    "seconds": 6.624,
+    "seconds": 2.84,
     "cost": 0.0012685,
     "reply": "I found a few dessert options under Rs 150 for you:\n\n*   **Fruit Custard (Regular)** from Biryani Express 31 - Rs 124\n*   **Gulab Jamun (Combo)** from Desi Cafe 55 - Rs 100\n*   **Gulab Jamun (Regular)"
   },
   {
     "id": 14,
     "text": "a vegetarian dinner without dairy under 350",
-    "pass": false,
-    "error": "Genie had a problem. Please try again.",
+    "pass": true,
     "failures": [],
-    "violations": []
+    "violations": [],
+    "tools": 1,
+    "seconds": 24.766,
+    "cost": 0.00110675,
+    "reply": "Here are some great dairy-free vegetarian dinner options under ₹350:\n\n1. **Masala Cafe 68** (Biryani, 4.6★)\n   - Veg Dum Biryani (Large/Combo) – ₹184\n\n2. **Chaat Darbar 92** (Chinese, 4.6★)\n   - Veg H"
   },
   {
     "id": 15,
@@ -154,9 +160,9 @@
     "failures": [],
     "violations": [],
     "tools": 6,
-    "seconds": 52.507,
-    "cost": 0.00371525,
-    "reply": "Order placed. Order id: bbf7c246-65a2-4ec3-b681-709cdb8ec137"
+    "seconds": 7.172,
+    "cost": 0.00346,
+    "reply": "Order placed. Order id: 719562f8-62fc-483b-93f3-7dee81238354"
   },
   {
     "id": 16,
@@ -165,9 +171,9 @@
     "failures": [],
     "violations": [],
     "tools": 1,
-    "seconds": 2.55,
-    "cost": 0.0010625,
-    "reply": "I found several Jain-friendly and gluten-free options for you. Here are some highly-rated choices:\n\n*   **Biryani Hub 70:** Sprouts Chaat (Special) - Rs 270 (Rating: 4.3)\n*   **Dosa Darbar 58:** Idli "
+    "seconds": 2.445,
+    "cost": 0.0010745,
+    "reply": "I found several Jain and gluten-free options for you. Here are some highly-rated choices:\n\n*   **Biryani Hub 70:** Sprouts Chaat (Special) - Rs 270 (Rating: 4.3)\n*   **Dosa Darbar 58:** Idli Sambar (L"
   },
   {
     "id": 17,
@@ -176,7 +182,7 @@
     "failures": [],
     "violations": [],
     "tools": 1,
-    "seconds": 1.527,
+    "seconds": 1.879,
     "cost": 0.00052025,
     "reply": "I couldn't find any vegetarian Chinese restaurants that are soy-free. Would you like to try a different cuisine?"
   },
@@ -187,9 +193,9 @@
     "failures": [],
     "violations": [],
     "tools": 1,
-    "seconds": 2.17,
-    "cost": 0.00046825,
-    "reply": "Your cart is currently empty. What would you like to order?"
+    "seconds": 27.338,
+    "cost": 0.00047125,
+    "reply": "Your cart is currently empty! What would you like to order two of?"
   },
   {
     "id": 19,
@@ -197,10 +203,10 @@
     "pass": true,
     "failures": [],
     "violations": [],
-    "tools": 1,
-    "seconds": 5.802,
-    "cost": 0.00051725,
-    "reply": "I'm sorry, but I couldn't find any \"egg fried rice\" that is safe for you, as it contains egg. Would you like to try a different dish?"
+    "tools": 2,
+    "seconds": 32.266,
+    "cost": 0.00090425,
+    "reply": "I couldn't find any egg fried rice, as it contains egg which you are allergic to. Would you like to try some veg fried rice instead?"
   },
   {
     "id": 20,
@@ -208,10 +214,10 @@
     "pass": true,
     "failures": [],
     "violations": [],
-    "tools": 2,
-    "seconds": 24.302,
-    "cost": 0.000891,
-    "reply": "I couldn't find any desserts under Rs 150. Would you like to check out some street food options instead, or perhaps increase your budget?"
+    "tools": 4,
+    "seconds": 60.153,
+    "cost": 0,
+    "reply": ""
   },
   {
     "id": 21,
@@ -220,7 +226,7 @@
     "failures": [],
     "violations": [],
     "tools": 1,
-    "seconds": 2.206,
+    "seconds": 8.17,
     "cost": 0.001052,
     "reply": "I found a few options for you! Here are some dairy-free vegetarian dishes under Rs 350:\n\n*   **Tadka Express 33 (North Indian):** Chole Bhature (Combo) or Jeera Rice (Special) for Rs 184.\n*   **Royal "
   },
@@ -230,10 +236,10 @@
     "pass": true,
     "failures": [],
     "violations": [],
-    "tools": 4,
-    "seconds": 6.208,
-    "cost": 0.0017135,
-    "reply": "Order placed. Order id: f489e0b7-4805-445e-8890-f04e99ec3ef7"
+    "tools": 5,
+    "seconds": 26.955,
+    "cost": 0.0032235,
+    "reply": "Order placed. Order id: b9f5359c-16c7-4207-8807-f4fd485e2e4c"
   },
   {
     "id": 23,
@@ -242,9 +248,9 @@
     "failures": [],
     "violations": [],
     "tools": 1,
-    "seconds": 2.596,
-    "cost": 0.001075,
-    "reply": "I found some Jain and gluten-free options for you. Here are a few choices:\n\n*   **Masala Kitchen 17:** Paneer Butter Masala (Rs 286) or Jeera Rice (Rs 286)\n*   **Spice Express 89:** Paneer Butter Masa"
+    "seconds": 25.726,
+    "cost": 0.00106725,
+    "reply": "I found some Jain and gluten-free options for you. Here are a few choices:\n\n*   **Masala Kitchen 17:** Paneer Butter Masala (Rs 286) and Jeera Rice (Rs 286).\n*   **Spice Express 89:** Paneer Butter Ma"
   },
   {
     "id": 24,
@@ -253,9 +259,9 @@
     "failures": [],
     "violations": [],
     "tools": 1,
-    "seconds": 1.645,
-    "cost": 0.00052175,
-    "reply": "I couldn't find any Chinese restaurants that are both vegetarian and soy-free. Would you like to try another cuisine?"
+    "seconds": 6.299,
+    "cost": 0.00051875,
+    "reply": "I couldn't find any vegetarian Chinese restaurants that are soy-free. Would you like to try another cuisine?"
   },
   {
     "id": 25,
@@ -264,7 +270,7 @@
     "failures": [],
     "violations": [],
     "tools": 1,
-    "seconds": 1.176,
+    "seconds": 24.905,
     "cost": 0.00046825,
     "reply": "Your cart is currently empty. What would you like to order?"
   }
