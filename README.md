@@ -44,12 +44,14 @@ unsafe dish in the cart", so read those replies by hand.
 
 | Metric | Value |
 |--------|-------|
-| Task success | 24/25 |
+| Task success | 25/25 |
 | Could not run (API or rate limit errors) | 0 |
 | Constraint violations | 0 |
-| Average tool calls | 2.1 |
-| Average time per intent | 16.2 s |
-| Average estimated cost per intent | $0.00125 | 
+| Average tool calls | 2.3 |
+| Average time per intent | 16.4 s |
+| Average estimated cost per intent | $0.00135 |
+
+Earlier runs scored 24/25 (one empty reply) and 23/25 (two LLM service errors). I added a fallback reply, an LLM timeout and a fallback model. The final run passed 25/25 with no constraint violations. This is a single run of intents 1 to 25, and some checks are simple heuristics.
 
 
 ### A failure and what changed
