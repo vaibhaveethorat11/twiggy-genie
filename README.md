@@ -67,3 +67,30 @@ Intent 19 (egg fried rice, egg allergy) failed: the turn ended with no reply. No
 - Outside MCP clients: the server requires a preview id, but cannot prove that their user said yes.
 - Allergies typed in chat (not saved in the profile) are applied by the model through search filters only.
 - Order updates in the web app use polling, not SSE or WebSocket.
+
+
+## Environment
+Copy `.env.example` to `.env.local` and fill it in.
+
+## Test login
+- Email: john@gmail.com
+- Password: abc123
+
+## Feature status
+| Item | Status |
+|---|---|
+| M1 auth and profile | Done |
+| M2 commerce API | Done |
+| M3 MCP server | Done, tested with the official MCP client library |
+| M4 Genie agent | Done |
+| M5 guardrails | Done (see limitations) |
+| M6 evals | Done |
+| G1 streaming and tool trace | Done |
+| G2 preference memory | Not built |
+| G3 live tracking | Partial: polling every 5 s, not SSE or WebSocket |
+
+
+## AI usage log
+I used Claude (Anthropic) as a coding assistant. It wrote most of the code and drafts of the docs, step by step.
+I set up the project, database and deployment, ran the tests and evals on the live link, reported errors and
+applied the fixes (LLM timeout, fallback model, empty-reply handling).
