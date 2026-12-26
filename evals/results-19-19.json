@@ -2,9 +2,12 @@
   {
     "id": 19,
     "text": "egg fried rice please",
-    "pass": false,
-    "error": "chat returned 504",
+    "pass": true,
     "failures": [],
-    "violations": []
+    "violations": [],
+    "tools": 1,
+    "seconds": 4.313,
+    "cost": 0.00053225,
+    "reply": "I'm sorry, but I couldn't find any \"egg fried rice\" that is safe for you, as you have an egg allergy. Would you like to try a different dish, perhaps a chicken or vegetable fried rice?"
   }
 ]

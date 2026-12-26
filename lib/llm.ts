@@ -16,23 +16,24 @@ export type Tool = { type: "function"; function: { name: string; description?: s
 
 const BASE_URL = process.env.LLM_BASE_URL ?? "https://generativelanguage.googleapis.com/v1beta/openai";
 const MODEL = process.env.LLM_MODEL ?? "gemini-3.1-flash-lite";
+const FALLBACK = process.env.LLM_FALLBACK_MODEL ?? "gemini-3.5-flash-lite";
 
 export async function streamChat(messages: Message[], tools: Tool[], onText: (delta: string) => void) {
-  const request = () =>
+  const request = (model:string) =>
     fetch(`${BASE_URL}/chat/completions`, {
       method: "POST",
       signal: AbortSignal.timeout(20000), // give up on a stuck call after 20 s
       headers: { "content-type": "application/json", authorization: `Bearer ${process.env.LLM_API_KEY}` },
       body: JSON.stringify({
-        model: MODEL, messages, tools, temperature: 0.2,
+        model: model, messages, tools, temperature: 0.2,
         stream: true, stream_options: { include_usage: true },
       }),
     });
 
-  let res = await request().catch(() => null); // null = timed out or network error
+  let res = await request(MODEL).catch(() => null); // null = timed out or network error
   if (!res || res.status === 429 || res.status >= 500) {
     await new Promise((r) => setTimeout(r, 2000)); // one retry
-    res = await request();
+    res = await request(FALLBACK);
   }
   if (!res.ok || !res.body) throw new Error(`LLM error ${res.status}: ${(await res.text()).slice(0, 300)}`);
 
